@@ -1,4 +1,4 @@
-# <img src="https://api.iconify.design/lucide:library.svg?color=%238A2BE2" width="32" height="32" align="center" /> Synapse Library
+# <img src="https://api.iconify.design/lucide/library.svg?color=%238A2BE2" width="32" height="32" align="center" /> Synapse Library
 
 > **A centralized knowledge hub for coding mastery and bilingual technical documentation.**
 > Dynamic, persistent, and precision-engineered for reading extensive multi-part courses.
@@ -13,7 +13,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list.svg?color=%238A2BE2" width="20" height="20" align="center" /> Table of Contents
+## <img src="https://api.iconify.design/lucide/list.svg?color=%238A2BE2" width="20" height="20" align="center" /> Table of Contents
 
 - [Overview](#overview)
 - [Features](#-features)
@@ -35,7 +35,7 @@ Built utilizing **pure Vanilla JavaScript ES Modules**, meaning no build steps (
 
 ---
 
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%238A2BE2" width="20" height="20" align="center" /> Features
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%238A2BE2" width="20" height="20" align="center" /> Features
 
 | Feature                 | Description                                                                       |
 | ----------------------- | --------------------------------------------------------------------------------- |
@@ -52,7 +52,7 @@ Built utilizing **pure Vanilla JavaScript ES Modules**, meaning no build steps (
 
 ---
 
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Stack
 
 | Layer            | Technology                                              |
 | ---------------- | ------------------------------------------------------- |
@@ -67,7 +67,7 @@ Built utilizing **pure Vanilla JavaScript ES Modules**, meaning no build steps (
 
 ---
 
-## <img src="https://api.iconify.design/lucide:git-pull-request.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture
+## <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture
 
 **Philosophy: The Single Page JSON Router**
 
@@ -111,7 +111,7 @@ index.html  →  app.js (Entry Point)
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="20" height="20" align="center" /> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="20" height="20" align="center" /> Project Structure
 
 ```
 synapse-library/
@@ -147,7 +147,7 @@ synapse-library/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:zap.svg?color=%238A2BE2" width="20" height="20" align="center" /> Performance Optimizations
+## <img src="https://api.iconify.design/lucide/zap.svg?color=%238A2BE2" width="20" height="20" align="center" /> Performance Optimizations
 
 | Optimization           | Impact                                                                    |
 | ---------------------- | ------------------------------------------------------------------------- |
@@ -160,7 +160,7 @@ synapse-library/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:rocket.svg?color=%238A2BE2" width="20" height="20" align="center" /> Getting Started
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%238A2BE2" width="20" height="20" align="center" /> Getting Started
 
 ```bash
 # Clone the repository
